@@ -3,6 +3,14 @@
     "tax-law": {
       "command": "npx",
       "args": ["-y", "tax-law-mcp"]
+    },
+    "hourei": {
+      "command": "npx",
+      "args": ["-y", "hourei-mcp-server"]
+    },
+    "labor-law": {
+      "command": "npx",
+      "args": ["-y", "labor-law-mcp"]
     }
   }
 }
