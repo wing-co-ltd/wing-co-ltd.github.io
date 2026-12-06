@@ -731,3 +731,5 @@ body.pg-left .studio-steps p.ip-arrow{text-align:center!important}
 .notice.news li+li{border-top:1px solid #efe4c6;padding-top:10px}
 .notice{flex-direction:column;align-items:flex-start;gap:8px}
 .notice p{font-weight:500}
+.entry .entry-stop.wide{display:block;width:100%;box-sizing:border-box;white-space:nowrap;font-size:clamp(10px,2.95vw,12px);letter-spacing:0;padding:5px 8px;text-align:center}
+.notice a{color:#8a6a24;text-decoration:underline}
