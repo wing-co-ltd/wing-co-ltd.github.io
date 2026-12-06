@@ -722,3 +722,4 @@ body.pg-left .studio-steps p.ip-arrow{text-align:center!important}
 .cform button.send{display:flex;align-items:center;justify-content:center;width:100%;padding:15px 18px;border-radius:999px;background:linear-gradient(100deg,#9c7a2e,#c9a95c 55%,#9c7a2e)!important;color:#fff!important;font-size:16px;font-weight:600;letter-spacing:.14em;box-shadow:0 8px 20px -10px rgba(90,66,20,.55)}
 .notice.policy{align-items:flex-start}
 .notice.policy p{font-weight:500;font-size:14px;line-height:1.85}
+.entry .entry-stop br+*{}.entry .entry-stop{border-radius:8px;line-height:1.6;padding:4px 10px}
