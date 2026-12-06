@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no, address=no, email=no, date=no">
+<title>お問い合わせ｜株式会社ウイング</title>
+<link rel="stylesheet" href="style.css?v=20261206211022">
+<link rel="stylesheet" href="style-v2.css?v=20261206211022">
+</head>
+<body class="pg-left">
+<header class="site-header">
+  <a class="logo" href="index.html"><span class="logo-mark">WING</span><span class="logo-sub">株式会社ウイング</span></a>
+  <button class="menu-btn" aria-label="メニュー" onclick="document.body.classList.toggle('nav-open')">MENU ☰</button>
+  <nav class="site-nav"><a href="index.html">トップ</a><a href="real-estate.html">不動産</a><a href="medical.html">コンサルティング</a><a href="art.html">絵画・展示</a><a href="index.html#company">会社概要</a><a href="contact.html" class="on">お問い合わせ</a></nav>
+</header>
+<main>
+
+<section class="page-hero"><p class="eyebrow">CONTACT</p><h1>お問い合わせ</h1>
+  <p class="hero-lead dark">下記のフォームにご記入のうえ、送信してください。担当者よりメールでご連絡いたします。</p></section>
+<section class="wrap">
+  <form class="cform" action="https://formsubmit.co/osuzuki5025@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="【WINGサイト】お問い合わせ">
+    <input type="hidden" name="_next" value="https://wing-co-ltd.github.io/thanks.html">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="true">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label><span class="lt">お問い合わせの種類</span><select name="種類" id="ctype"><option value="不動産（売却・買取のご相談）" data-k="realestate">不動産（売却・買取のご相談）</option><option value="絵画のご購入" data-k="art">絵画のご購入</option><option value="コンサルティング" data-k="consulting">コンサルティング</option><option value="その他" data-k="other">その他</option></select></label>
+    <label><span class="lt">お名前 <b>必須</b></span><input type="text" name="お名前" required autocomplete="name"></label>
+    <label><span class="lt">会社名</span><input type="text" name="会社名" autocomplete="organization"></label>
+    <label><span class="lt">メールアドレス <b>必須</b></span><input type="email" name="email" required autocomplete="email" inputmode="email"></label>
+    <label><span class="lt">お電話番号</span><input type="tel" name="電話番号" autocomplete="tel" inputmode="tel"></label>
+    <label><span class="lt">お問い合わせ内容 <b>必須</b></span><textarea name="お問い合わせ内容" rows="7" required></textarea></label>
+    <button type="submit" class="mail-btn send">送信する</button>
+    <p class="note">ご入力いただいた情報は、お問い合わせへの回答のみに使用します。</p>
+  </form>
+</section>
+<script>
+(function(){var t=new URLSearchParams(location.search).get("type");if(!t)return;
+var o=document.querySelector('#ctype option[data-k="'+t+'"]');if(o)o.selected=true;})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="logo-mark">WING</div>
+  <p>株式会社ウイング<br>不動産事業 × コンサルティング<br>名古屋市中村区郷前町2丁目43-1</p>
+  <nav><a href="index.html">トップ</a><a href="real-estate.html">不動産</a><a href="medical.html">コンサルティング</a><a href="art.html">絵画・展示</a><a href="index.html#company">会社概要</a><a href="contact.html" class="on">お問い合わせ</a></nav>
+  <p class="copy">© WING Co., Ltd.</p>
+</footer>
+<script src="site.js?v=20261206211022"></script>
+<script src="site-v2.js?v=20261206211022"></script>
+</body>
+</html>
