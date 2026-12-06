@@ -743,3 +743,4 @@ body.pg-left .studio-steps p.ip-arrow{text-align:center!important}
 .news-item h3{margin:2px 0 6px;font-size:16px}
 .news-item p{margin:0;font-size:14px;line-height:1.85}
 .news-item:target{box-shadow:0 0 0 3px rgba(216,196,143,.6)}
+.cform-msg{margin:0;color:#b4462f;font-size:13.5px;text-align:center}.cform button.send:disabled{opacity:.6}

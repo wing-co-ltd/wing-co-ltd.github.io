@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="format-detection" content="telephone=no, address=no, email=no, date=no">
 <title>お問い合わせ｜株式会社ウイング</title>
-<link rel="stylesheet" href="style.css?v=20261207070403">
-<link rel="stylesheet" href="style-v2.css?v=20261207070403">
+<link rel="stylesheet" href="style.css?v=20261207070734">
+<link rel="stylesheet" href="style-v2.css?v=20261207070734">
 </head>
 <body class="pg-left">
 <header class="site-header">
@@ -36,8 +36,15 @@
   </form>
 </section>
 <script>
-(function(){var t=new URLSearchParams(location.search).get("type");if(!t)return;
-var o=document.querySelector('#ctype option[data-k="'+t+'"]');if(o)o.selected=true;})();
+(function(){var t=new URLSearchParams(location.search).get("type");if(t){
+var o=document.querySelector('#ctype option[data-k="'+t+'"]');if(o)o.selected=true;}
+var f=document.querySelector(".cform"),b=f.querySelector("button.send"),m=document.createElement("p");m.className="cform-msg";b.after(m);
+f.addEventListener("submit",function(e){e.preventDefault();if(f._honey&&f._honey.value)return;
+b.disabled=true;b.textContent="送信中…";m.textContent="";
+fetch(f.action.replace("formsubmit.co/","formsubmit.co/ajax/"),{method:"POST",headers:{"Accept":"application/json"},body:new FormData(f)})
+.then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=="true")throw j;location.href="thanks.html";});})
+.catch(function(){b.disabled=false;b.textContent="送信する";m.textContent="ただいま送信できませんでした。お手数ですが、しばらく時間をおいてもう一度お試しください。";});
+});})();
 </script>
 </main>
 <footer class="site-footer">
@@ -46,7 +53,7 @@ var o=document.querySelector('#ctype option[data-k="'+t+'"]');if(o)o.selected=tr
   <nav><a href="index.html">トップ</a><a href="real-estate.html">不動産</a><a href="medical.html">コンサルティング</a><a href="art.html">絵画・展示</a><a href="index.html#company">会社概要</a><a href="contact.html" class="on">お問い合わせ</a></nav>
   <p class="copy">© WING Co., Ltd.</p>
 </footer>
-<script src="site.js?v=20261207070403"></script>
-<script src="site-v2.js?v=20261207070403"></script>
+<script src="site.js?v=20261207070734"></script>
+<script src="site-v2.js?v=20261207070734"></script>
 </body>
 </html>
